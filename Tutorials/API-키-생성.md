@@ -1,5 +1,5 @@
 [https://developers.nexon.com/](https://github.com/zxc010613/kartrider.api.net)에 접속해서 로그인하세요.  
-![NEXON Developers main](Tutorials/image/image1.jpg)
+![NEXON Developers main](../Tutorials/images/image1.jpg)
 왼쪽 상단에 게임 선택 후 카트라이더를 선택합니다.
 ![NEXON Developers main](image1/image2.jpg)
 오른쪽 상단 마이페이지를 클릭합니다. 
