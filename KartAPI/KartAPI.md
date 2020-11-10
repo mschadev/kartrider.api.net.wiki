@@ -1,7 +1,7 @@
 KartAPI는 1개의 생성자, 6개의 정적 혹은 인스턴스 메서드로 이루어져 있습니다.  
 HTTP 통신을 위한 클래스로 [System.Net.Http.HttpClient](https://docs.microsoft.com/ko-kr/dotnet/api/system.net.http.httpclient?view=netcore-3.1)를 사용합니다.  
 KartAPI는 싱글톤 패턴으로 구현해 사용하는 것을 강력히 추천합니다.  
-+ [싱글톤 디자인 패턴에 대해](싱글톤-패턴에-대해)
++ [싱글톤 디자인 패턴에 대해](싱글톤-디자인-패턴에-대해)
 
 ## 메서드
 |이름|설명|정적 유무|
