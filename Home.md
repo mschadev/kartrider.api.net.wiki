@@ -5,5 +5,5 @@
 + [기본적인 사용 예제](기본적인-사용-예제)
 
 ## 클래스
-+ KartAPI
++ [KartAPI](KartAPI)
 + Metadata
