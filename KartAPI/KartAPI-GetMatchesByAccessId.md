@@ -244,7 +244,7 @@ namespace test
                 "effd66758144a29868663aa50e85d3d95c5bc0147d7fdb9802691c2087f3416e" //스피드 팀전
                 }); //가장 최근 매치부터 스피드 팀전 매치 5판 조회
 
-            metadata.HashToString(ref matchResponse,"알 수 없음"); //HashID를 읽을 수 있는 문자열로 변경
+            metadata.HashToString(matchResponse,"알 수 없음"); //HashID를 읽을 수 있는 문자열로 변경
 
             Console.WriteLine("플레이어 이름: " + matchResponse.NickName+"\n");
             foreach(Match matchesByType in matchResponse.Matches)

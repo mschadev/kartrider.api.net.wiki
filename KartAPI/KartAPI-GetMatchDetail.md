@@ -241,7 +241,7 @@ namespace test
             Metadata metadata = new Metadata(true);
             KartAPI kartAPI = new KartAPI("API KEY");
             MatchDetail matchDetail = kartAPI.GetMatchDetail("01ef001a880b7652");
-            metadata.HashToString(ref matchDetail);
+            metadata.HashToString(matchDetail);
             Console.WriteLine("채널 이름: " +matchDetail.ChannelName);
             Console.WriteLine("게임 스피드: " +matchDetail.GameSpeed);
             Console.WriteLine("매치 고유 식별자: " +matchDetail.MatchId);

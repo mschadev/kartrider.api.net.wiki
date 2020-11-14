@@ -64,7 +64,7 @@ namespace test
             KartAPI kartAPI = new KartAPI("API KEY");
             AllMatches allMatches =  kartAPI.GetAllMatches(null, null,0,110); //가장 최근 매치부터 110판 조회
 
-            metadata.HashToString(ref allMatches, "알 수 없음"); //HashID를 읽을 수 있는 문자열로 변경
+            metadata.HashToString(allMatches, "알 수 없음"); //HashID를 읽을 수 있는 문자열로 변경
 
             foreach(MatchesByMatchType matchesByMatchTypes in allMatches.Matches)
             {
