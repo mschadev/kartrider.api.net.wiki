@@ -2,9 +2,13 @@
 **조회 시작 날짜**를 기준으로 가장 최근에 진행된 매치부터 **오프셋**만큼 **조회 종료 날짜**까지 조회합니다.  
 + 첫 번째 인수로 조회 시작 날짜를 전달하면 됩니다.  
   비어 있는 경우, 현재 시간을 기준으로 매치 리스트를 조회합니다.  
-  (내부에서 [DateTime.ToUniversalTime](https://docs.microsoft.com/ko-kr/dotnet/api/system.datetime.touniversaltime?view=netcore-3.1) 메서드를 사용해 UTC로 변환하므로, 변환을 안해도 됩니다.)  
+  > (내부에서 [DateTime.ToUniversalTime](https://docs.microsoft.com/ko-kr/dotnet/api/system.datetime.touniversaltime?view=netcore-3.1) 메서드를 사용해 UTC로 변환하므로, 변환을 안해도 됩니다.)  
+
+  **1.0.5버전부터 UTC로 직접 변환해서 넘겨주셔야 합니다.**
 + 두 번째 인수로 조회 종료 날짜를 전달하면 됩니다.  
-  (내부에서 [DateTime.ToUniversalTime](https://docs.microsoft.com/ko-kr/dotnet/api/system.datetime.touniversaltime?view=netcore-3.1) 메서드를 사용해 UTC로 변환하므로, 변환을 안해도 됩니다.)
+  > (내부에서 [DateTime.ToUniversalTime](https://docs.microsoft.com/ko-kr/dotnet/api/system.datetime.touniversaltime?view=netcore-3.1) 메서드를 사용해 UTC로 변환하므로, 변환을 안해도 됩니다.)  
+
+  **1.0.5버전부터 UTC로 직접 변환해서 넘겨주셔야 합니다.**
 + 세 번째 인수로 최근 매치 기준으로 `N`만큼 건너뛴 후 조회를 시작하게 됩니다.  
   `N`을 전달하면 됩니다.
 + 네 번째 인수로 가져올 매치 수를 전달하면 됩니다.
