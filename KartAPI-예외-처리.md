@@ -1,7 +1,7 @@
 ## 예외 처리
-> 참고: Kartrider.API 1.0.4-beta.1부터 지원됩니다.
+> 참고: Kartrider.API 1.0.5부터 지원됩니다.
 
-KartAPI 클래스 인스턴스 메서드를 호출 후 200외에 상태 코드가 반환된다면, [KartAPIException](https://github.com/zxc010613/kartrider.api.net/blob/main/Kartrider.API/Exceptions/KartAPIException.cs)가 반환됩니다.
+KartAPI 클래스 인스턴스 메서드를 호출 후 200외에 상태 코드가 반환된다면, [KartApiRequestException](https://github.com/zxc010613/kartrider.api.net/blob/main/Kartrider.API/Exceptions/KartApiRequestException.cs)가 반환됩니다.
 
 ### 예
 ```cs
@@ -26,7 +26,7 @@ namespace test
                 kartAPI.GetUserInfoByNickname("asdasdasdasd");
             }
             //When은 C# 6.0부터(https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/when#when-in-a-catch-statement)
-            catch(KartAPIException e) when(e.StatusCode == KartAPIStatusCode.NotFound) // 해당 플레이어가 없을 때
+            catch(KartApiRequestExceptione) when(e.StatusCode == KartAPIStatusCode.NotFound) // 해당 플레이어가 없을 때
             {
                 Console.WriteLine("상태 코드: " + e.StatusCode);
                 Console.WriteLine("쿼리: " + e.QueryParameter);
