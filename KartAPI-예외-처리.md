@@ -20,13 +20,13 @@ namespace test
     {
         static void Main(string[] args)
         {
-            KartAPI kartAPI = new KartAPI("API 키");
+            KartApi kartAPI = new KartApi("API 키");
             try
             {
                 kartAPI.GetUserInfoByNickname("asdasdasdasd");
             }
             //When은 C# 6.0부터(https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/when#when-in-a-catch-statement)
-            catch(KartApiRequestExceptione) when(e.StatusCode == KartAPIStatusCode.NotFound) // 해당 플레이어가 없을 때
+            catch(KartApiRequestException e) when(e.StatusCode == KartApiStatusCode.NotFound) // 해당 플레이어가 없을 때
             {
                 Console.WriteLine("상태 코드: " + e.StatusCode);
                 Console.WriteLine("쿼리: " + e.QueryParameter);
